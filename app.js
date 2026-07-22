@@ -5,12 +5,12 @@ import dotenv from 'dotenv';
 
 const app = express();
 
-app.get("/peliculas", (req, res) => {
-    res.send("peliculas")
+app.get("/calificaciones", (req, res) => {
+    res.send("mostar las calificaciones de los usuarios")
 })
 
-app.get("/dulceria", (req,res ) => {
-    res.send("aqui se mostraran los productos de la dulceria")
+app.get("/faltas", (req,res ) => {
+    res.send("aqui se mostraran las faltas de los usuarios")
 })
 app.get("/usuarios", (req,res) => {
   res.send("aqui se mostraran los usuarios registrados")
